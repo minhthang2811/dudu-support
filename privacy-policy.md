@@ -1,6 +1,6 @@
 # Privacy Policy for DuDu Badminton
 
-**Last updated: 13 November 2026**
+**Last updated: 24 December 2026**
 
 DuDu Badminton is a warm-up and stretching coach that keeps your progress on
 your device and, if you use iCloud, in your own private iCloud, so it can follow
@@ -37,6 +37,9 @@ picks up where the old one left off.
   your custom routines, your settings (including your name, weekly goal and
   language), and your rewards (capsules, stickers and
   stardust).
+- **Body Check:** from version 1.4.0, your Body Check results (the date, and
+  your left and right result for each test) are kept on your device and synced in
+  the same way. Reset progress deletes them too.
 - **Where it goes:** Apple's iCloud, into the *private* database of your own
   iCloud account, in a container only DuDu uses
   (`iCloud.com.minhthang.dudu`). We, the developer, cannot see or read it. The
@@ -110,7 +113,9 @@ dụng hoặc chọn Hồ sơ → Xóa tiến trình.
 
 Từ phiên bản 1.1.0, DuDu còn đồng bộ tiến trình (các buổi tập, bài tập tự tạo,
 cài đặt, hộp quà, nhãn dán và bụi sao) vào **iCloud riêng tư của chính bạn** để
-các thiết bị cùng đăng nhập iCloud có cùng dữ liệu. Dữ liệu được mã hóa đầu cuối
+các thiết bị cùng đăng nhập iCloud có cùng dữ liệu. Từ phiên bản 1.4.0, kết quả
+Kiểm tra cơ thể (ngày làm, kết quả bên trái và bên phải của từng bài thử) cũng
+được lưu và đồng bộ theo cách này, và bị xóa khi bạn xóa tiến trình. Dữ liệu được mã hóa đầu cuối
 và nhà phát triển không thể xem. Không có bên thứ ba nào tham gia. Bạn có thể tắt
 đồng bộ trong Hồ sơ → Cài đặt → Đồng bộ iCloud. Để xóa dữ liệu, chọn Hồ sơ → Xóa
 tiến trình trong ứng dụng, rồi xóa bản sao trong Cài đặt iPhone → tên của bạn →
