@@ -1,6 +1,6 @@
 # Privacy Policy for DuDu Badminton
 
-**Last updated: 24 December 2026**
+**Last updated: 25 December 2026**
 
 DuDu Badminton is a warm-up and stretching coach that keeps your progress on
 your device and, if you use iCloud, in your own private iCloud, so it can follow
@@ -37,9 +37,17 @@ picks up where the old one left off.
   your custom routines, your settings (including your name, weekly goal and
   language), and your rewards (capsules, stickers and
   stardust).
+- **Play days, breaks and time on court:** from version 1.3.0, the days and times
+  you say you play, the breaks you take (their start and end dates) and your
+  time in Court mode (when you started and finished) are kept on your device
+  and synced in the same way. Reset progress deletes your breaks and time on
+  court. Your play days are a setting, so they stay.
 - **Body Check:** from version 1.4.0, your Body Check results (the date, and
   your left and right result for each test) are kept on your device and synced in
   the same way. Reset progress deletes them too.
+- **Racket hand:** from version 1.5.0, if you tell DuDu which hand holds your
+  racket, that is kept on your device and synced in the same way. It is a
+  setting, so it stays after Reset progress.
 - **Where it goes:** Apple's iCloud, into the *private* database of your own
   iCloud account, in a container only DuDu uses
   (`iCloud.com.minhthang.dudu`). We, the developer, cannot see or read it. The
@@ -113,9 +121,15 @@ dụng hoặc chọn Hồ sơ → Xóa tiến trình.
 
 Từ phiên bản 1.1.0, DuDu còn đồng bộ tiến trình (các buổi tập, bài tập tự tạo,
 cài đặt, hộp quà, nhãn dán và bụi sao) vào **iCloud riêng tư của chính bạn** để
-các thiết bị cùng đăng nhập iCloud có cùng dữ liệu. Từ phiên bản 1.4.0, kết quả
+các thiết bị cùng đăng nhập iCloud có cùng dữ liệu. Từ phiên bản 1.3.0, ngày và
+giờ chơi bạn chọn, các đợt tạm nghỉ (ngày bắt đầu và kết thúc) và thời gian trên
+sân (giờ bắt đầu và kết thúc mỗi buổi) cũng được lưu và đồng bộ theo cách này.
+Xóa tiến trình sẽ xóa các đợt tạm nghỉ và thời gian trên sân, còn ngày chơi là
+cài đặt nên được giữ lại. Từ phiên bản 1.4.0, kết quả
 Kiểm tra cơ thể (ngày làm, kết quả bên trái và bên phải của từng bài thử) cũng
-được lưu và đồng bộ theo cách này, và bị xóa khi bạn xóa tiến trình. Dữ liệu được mã hóa đầu cuối
+được lưu và đồng bộ theo cách này, và bị xóa khi bạn xóa tiến trình.
+Từ phiên bản 1.5.0, tay cầm vợt (nếu bạn chọn) cũng được lưu và đồng bộ như vậy;
+đây là cài đặt nên được giữ lại khi bạn xóa tiến trình. Dữ liệu được mã hóa đầu cuối
 và nhà phát triển không thể xem. Không có bên thứ ba nào tham gia. Bạn có thể tắt
 đồng bộ trong Hồ sơ → Cài đặt → Đồng bộ iCloud. Để xóa dữ liệu, chọn Hồ sơ → Xóa
 tiến trình trong ứng dụng, rồi xóa bản sao trong Cài đặt iPhone → tên của bạn →
