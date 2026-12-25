@@ -22,10 +22,14 @@ you finish (when, how long, which moves and how you felt), the routines you
 build, your capsules, stickers and stardust, and your language, appearance,
 voice, sound and haptics choices.
 
-That copy is removed when you delete the app, or when you choose
-Profile → Reset progress. If you have iCloud Backup enabled, it may be included
-in your device backup; that backup is governed by
-[Apple's privacy policy](https://www.apple.com/legal/privacy/), not ours.
+That copy is removed when you delete the app. Profile → Reset progress removes
+part of it: the sessions you finished, your Body Check results, your breaks and
+time on court, and your capsules, stickers and stardust. It keeps your name,
+your settings (including your play days and racket hand) and the routines you
+build.
+
+If you have iCloud Backup enabled, that copy may be included in your device
+backup; that backup is governed by [Apple's privacy policy](https://www.apple.com/legal/privacy/), not ours.
 
 ## iCloud sync
 
@@ -66,7 +70,7 @@ picks up where the old one left off.
   Settings → your name → iCloud. To delete DuDu's copy in iCloud, first choose
   Profile → Reset progress in DuDu, then use Settings → your name → iCloud →
   Manage Storage → DuDu Badminton → Delete Data. Resetting without turning sync
-  off removes the data from your other devices too, as the reset syncs like any
+  off removes the same things from your other devices too, as the reset syncs like any
   other change.
 
 ## Voice coach
@@ -117,7 +121,10 @@ DuDu Badminton **không thu thập bất kỳ dữ liệu nào**. Ứng dụng k
 chủ riêng, không có tài khoản, không quảng cáo và không phân tích. Mọi thứ (tên,
 mục tiêu, các buổi tập, bài tập tự tạo, hộp quà, nhãn dán và cài đặt) được lưu
 trong bộ nhớ riêng của ứng dụng trên thiết bị của bạn và bị xóa khi bạn xóa ứng
-dụng hoặc chọn Hồ sơ → Xóa tiến trình.
+dụng. Hồ sơ → Xóa tiến trình chỉ xóa một phần: các buổi tập đã hoàn thành, kết
+quả Kiểm tra cơ thể, các đợt tạm nghỉ, thời gian trên sân, hộp quà, nhãn dán và
+bụi sao. Tên, cài đặt (gồm cả ngày chơi và tay cầm vợt) và bài tập tự tạo được
+giữ lại.
 
 Từ phiên bản 1.1.0, DuDu còn đồng bộ tiến trình (các buổi tập, bài tập tự tạo,
 cài đặt, hộp quà, nhãn dán và bụi sao) vào **iCloud riêng tư của chính bạn** để
@@ -131,8 +138,8 @@ Kiểm tra cơ thể (ngày làm, kết quả bên trái và bên phải của t
 Từ phiên bản 1.5.0, tay cầm vợt (nếu bạn chọn) cũng được lưu và đồng bộ như vậy;
 đây là cài đặt nên được giữ lại khi bạn xóa tiến trình. Dữ liệu được mã hóa đầu cuối
 và nhà phát triển không thể xem. Không có bên thứ ba nào tham gia. Bạn có thể tắt
-đồng bộ trong Hồ sơ → Cài đặt → Đồng bộ iCloud. Để xóa dữ liệu, chọn Hồ sơ → Xóa
-tiến trình trong ứng dụng, rồi xóa bản sao trong Cài đặt iPhone → tên của bạn →
+đồng bộ trong Hồ sơ → Cài đặt → Đồng bộ iCloud. Để xóa bản sao trong iCloud, chọn Hồ sơ → Xóa
+tiến trình trong ứng dụng, rồi xóa dữ liệu DuDu trong Cài đặt iPhone → tên của bạn →
 iCloud → Quản lý dung lượng. Giọng hướng dẫn dùng bộ đọc giọng nói có sẵn của
 Apple, chạy ngay trên máy. DuDu không theo dõi bạn.
 
